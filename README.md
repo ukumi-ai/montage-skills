@@ -1,6 +1,6 @@
 # montage-skills
 
-Agent skills for [Montage](https://ukumi.ai) covering video ingestion, clip creation, and transcript-based writing and research via the Montage MCP server.
+Agent skills for [Montage](https://ukumi.ai) covering video import, finding and exporting clips, social scheduling, and transcript-based writing and research via the Montage MCP server.
 
 ## Install
 
@@ -14,9 +14,13 @@ Or find them on [skills.sh](https://skills.sh).
 
 | Skill | What it does |
 |-------|--------------|
-| [ingest-video](skills/ingest-video/SKILL.md) | Ingest a video into Montage from a Google Drive or Dropbox link and track the pipeline to completion. |
-| [create-moment](skills/create-moment/SKILL.md) | Create an editable moment (clip) from an ingested video and deliver an editor link. |
-| [repurpose-recordings](skills/repurpose-recordings/SKILL.md) | Use recordings as evidence for posts, case studies, summaries, and cross-video research. |
+| [start-here](skills/start-here/SKILL.md) | See what Montage can do with your videos and pick a next step. |
+| [import-video](skills/import-video/SKILL.md) | Import a video from a Google Drive or Dropbox link and report when it's ready. |
+| [find-clips](skills/find-clips/SKILL.md) | Find the best clips for Shorts, Reels, TikTok or LinkedIn and save them as editable clips. |
+| [export-clips](skills/export-clips/SKILL.md) | Render clips into downloadable files, optionally with a public share link. |
+| [schedule-posts](skills/schedule-posts/SKILL.md) | Write captions and schedule clips on your social accounts through an approval you confirm. |
+| [repurpose-recording](skills/repurpose-recording/SKILL.md) | Turn one recording into posts, a blog, a newsletter, show notes or a summary. |
+| [research-recordings](skills/research-recordings/SKILL.md) | Answer a question across recordings with timestamped quotes. |
 
 These skills require a connected Montage MCP server. Available workflows depend on the capabilities the connected server reports.
 
